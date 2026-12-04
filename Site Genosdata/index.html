@@ -1,0 +1,652 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aprenda sobre os sistemas LIMS e ELN com a GenosData.">
+  <title>GenosData | LIMS e ELN</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <!-- CABEÇALHO -->
+  <header class="header" id="header">
+    <nav class="navbar container">
+
+      <!-- COLOQUE SUA LOGO AQUI -->
+      <a href="#inicio" class="logo">
+        <img src="./Favicons/Logo Preta.png" alt="GenosData" class="logo-img">
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Abrir menu" aria-expanded="false"
+        aria-controls="navLinks">☰</button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#sistemas">Sistemas</a>
+        <a href="#comparacao">Comparação</a>
+        <a href="#tutorial">Como usar</a>
+        <a href="#aplicacoes">Aplicações</a>
+        <a href="#faq">Dúvidas</a>
+        <a href="#tutorial" class="nav-cta">Começar agora ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- PRIMEIRA SEÇÃO -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            TECNOLOGIA PARA LABORATÓRIOS
+          </div>
+
+          <h1>
+            A ciência evolui.
+            <span class="gradient-text">Seus dados também.</span>
+          </h1>
+
+          <p>
+            Descubra como LIMS e ELN transformam
+            a organização de laboratórios,
+            facilitam pesquisas e conectam
+            informações científicas.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#sistemas" class="btn btn-primary">
+              Explorar sistemas ↗
+            </a>
+            <a href="#tutorial" class="btn btn-outline">
+              Aprender passo a passo ↓
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div>
+              <strong>01</strong>
+              <span>Gestão de amostras</span>
+            </div>
+            <div>
+              <strong>02</strong>
+              <span>Pesquisa digital</span>
+            </div>
+            <div>
+              <strong>03</strong>
+              <span>Dados conectados</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PAINEL TECNOLÓGICO -->
+        <div class="hero-visual reveal">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+
+          <div class="floating-tag floating-one">
+            ◈ Dados organizados
+          </div>
+          <div class="floating-tag floating-two">
+            ✓ Pesquisa conectada
+          </div>
+
+          <div class="dashboard">
+            <div class="dashboard-header">
+              <div class="window-dots">
+                <i></i><i></i><i></i>
+              </div>
+              <span>LABORATORY / OVERVIEW</span>
+              <small>● DEMO</small>
+            </div>
+
+            <div class="dashboard-body">
+              <div class="dashboard-title">
+                <div>
+                  <span>PAINEL CIENTÍFICO</span>
+                  <h3>Visão geral</h3>
+                </div>
+                <div class="dashboard-logo">✳</div>
+              </div>
+
+              <div class="dashboard-metrics">
+                <div class="metric">
+                  <span>Amostras</span>
+                  <strong>1.248</strong>
+                  <small>Dados ilustrativos</small>
+                </div>
+                <div class="metric">
+                  <span>Experimentos</span>
+                  <strong>386</strong>
+                  <small>Dados ilustrativos</small>
+                </div>
+              </div>
+
+              <div class="chart-panel">
+                <div class="chart-heading">
+                  <strong>Atividade do laboratório</strong>
+                  <span>7 dias</span>
+                </div>
+
+                <div class="chart-bars">
+                  <div style="--height:40%"></div>
+                  <div style="--height:63%"></div>
+                  <div style="--height:52%"></div>
+                  <div style="--height:78%"></div>
+                  <div style="--height:66%"></div>
+                  <div style="--height:93%"></div>
+                  <div style="--height:75%"></div>
+                </div>
+
+                <div class="chart-labels">
+                  <span>S</span><span>T</span><span>Q</span>
+                  <span>Q</span><span>S</span><span>S</span>
+                  <span>D</span>
+                </div>
+              </div>
+
+              <div class="dashboard-footer">
+                <span class="status-dot"></span>
+                Painel demonstrativo
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="section-label">TRANSFORMAÇÃO DIGITAL</span>
+          <h2>
+            Uma nova maneira de
+            <span class="gradient-text">fazer ciência.</span>
+          </h2>
+          <p>
+            A tecnologia ajuda os laboratórios
+            a organizar dados, acompanhar processos
+            e documentar descobertas científicas.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon">⌘</div>
+            <span class="card-number">01</span>
+            <h3>Organização inteligente</h3>
+            <p>
+              Centralize registros de amostras,
+              resultados e experimentos em
+              ambientes digitais.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">◎</div>
+            <span class="card-number">02</span>
+            <h3>Rastreabilidade</h3>
+            <p>
+              Acompanhe o histórico de operações
+              e mantenha registros estruturados
+              para consultas e revisões.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">✧</div>
+            <span class="card-number">03</span>
+            <h3>Colaboração científica</h3>
+            <p>
+              Facilite a troca de informações
+              entre pesquisadores e equipes
+              de laboratório.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SISTEMAS -->
+    <section class="section section-soft" id="sistemas">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">CONHEÇA OS SISTEMAS</span>
+          <h2>
+            Dois sistemas.
+            <span class="gradient-text">Novas possibilidades.</span>
+          </h2>
+          <p>
+            Conheça as principais funcionalidades
+            de LIMS e ELN e descubra como
+            eles ajudam no dia a dia.
+          </p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Sistemas">
+          <button class="tab active" id="system-tab-lims"
+            role="tab" aria-selected="true"
+            aria-controls="systemPanel" data-system="lims">
+            ◈ Sistema LIMS
+          </button>
+          <button class="tab" id="system-tab-eln"
+            role="tab" aria-selected="false"
+            aria-controls="systemPanel" data-system="eln">
+            ✳ Sistema ELN
+          </button>
+        </div>
+
+        <div class="system-panel" id="systemPanel"
+          role="tabpanel" aria-labelledby="system-tab-lims">
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARAÇÃO -->
+    <section class="section" id="comparacao">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="section-label">ENTENDA AS DIFERENÇAS</span>
+          <h2>
+            LIMS <span class="vs">vs.</span>
+            <span class="gradient-text">ELN</span>
+          </h2>
+          <p>
+            Embora possam trabalhar juntos,
+            os sistemas possuem funções principais diferentes.
+          </p>
+        </div>
+
+        <div class="table-wrapper reveal">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>Característica</th>
+                <th>LIMS</th>
+                <th>ELN</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Objetivo</td>
+                <td>Gerenciar amostras e processos</td>
+                <td>Documentar experimentos</td>
+              </tr>
+              <tr>
+                <td>Principal uso</td>
+                <td>Rotinas laboratoriais</td>
+                <td>Pesquisa e desenvolvimento</td>
+              </tr>
+              <tr>
+                <td>Informações</td>
+                <td>Amostras, testes e resultados</td>
+                <td>Protocolos, notas e observações</td>
+              </tr>
+              <tr>
+                <td>Benefício</td>
+                <td>Controle e rastreabilidade</td>
+                <td>Documentação e colaboração</td>
+              </tr>
+              <tr>
+                <td>Usuários comuns</td>
+                <td>Analistas e equipes de qualidade</td>
+                <td>Pesquisadores e cientistas</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="table-note">
+          As funcionalidades variam conforme o
+          fornecedor e a configuração do software.
+        </p>
+      </div>
+    </section>
+
+    <!-- COMO USAR LIMS E ELN -->
+    <section class="section section-soft" id="tutorial">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="section-label">APRENDA NA PRÁTICA</span>
+          <h2>
+            Como utilizar
+            <span class="gradient-text">LIMS e ELN?</span>
+          </h2>
+          <p>
+            Aprenda cada etapa com exemplos práticos,
+            explicações simples e um tutorial interativo.
+          </p>
+        </div>
+
+        <div class="tabs tutorial-tabs" role="tablist"
+          aria-label="Escolha o tutorial">
+          <button class="tab active" id="tutorial-tab-lims"
+            role="tab" aria-selected="true"
+            aria-controls="tutorialPanel"
+            data-tutorial="lims">
+            ◈ Tutorial LIMS
+          </button>
+          <button class="tab" id="tutorial-tab-eln"
+            role="tab" aria-selected="false"
+            aria-controls="tutorialPanel"
+            data-tutorial="eln">
+            ✳ Tutorial ELN
+          </button>
+        </div>
+
+        <div class="tutorial-layout" id="tutorialPanel"
+          role="tabpanel" aria-labelledby="tutorial-tab-lims">
+
+          <aside class="tutorial-sidebar">
+            <span class="sidebar-label">
+              ETAPAS DO APRENDIZADO
+            </span>
+            <div class="tutorial-steps" id="tutorialSteps"></div>
+          </aside>
+
+          <div class="tutorial-main">
+            <div class="progress-header">
+              <span id="tutorialCounter">Etapa 1 de 6</span>
+              <span id="tutorialPercent">17%</span>
+            </div>
+
+            <div class="progress-track">
+              <div id="tutorialProgressBar"></div>
+            </div>
+
+            <div class="tutorial-content" aria-live="polite">
+              <div class="tutorial-icon" id="tutorialIcon">⌘</div>
+              <span class="step-label" id="tutorialLabel">
+                PASSO 01
+              </span>
+              <h3 id="tutorialTitle">Primeiro acesso</h3>
+              <p id="tutorialDescription"></p>
+
+              <div class="example-box">
+                <strong>◈ EXEMPLO PRÁTICO</strong>
+                <p id="tutorialExample"></p>
+              </div>
+            </div>
+
+            <div class="tutorial-controls">
+              <button class="btn-prev" id="tutorialPrev">
+                ← Anterior
+              </button>
+              <button class="btn-next" id="tutorialNext">
+                Próxima etapa →
+              </button>
+            </div>
+
+            <button class="btn-restart" id="tutorialRestart" hidden>
+              ↻ Reiniciar tutorial
+            </button>
+          </div>
+        </div>
+
+        <p class="tutorial-note">
+          Este tutorial é uma demonstração educativa.
+          As telas podem variar de acordo com o software utilizado.
+        </p>
+      </div>
+    </section>
+
+    <!-- APLICAÇÕES -->
+    <section class="section" id="aplicacoes">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">ONDE SÃO UTILIZADOS?</span>
+          <h2>
+            Tecnologia em
+            <span class="gradient-text">diferentes áreas.</span>
+          </h2>
+          <p>
+            Conheça setores que utilizam sistemas
+            digitais para gestão e pesquisa.
+          </p>
+        </div>
+
+        <div class="application-grid">
+          <article class="application-card reveal">
+            <div class="application-art art-blue">
+              <span>01</span>
+              <div>✳</div>
+            </div>
+            <div class="application-info">
+              <small>CIÊNCIAS DA VIDA</small>
+              <h3>Biotecnologia</h3>
+              <p>
+                Organização de amostras, experimentos
+                e dados de pesquisa.
+              </p>
+            </div>
+          </article>
+
+          <article class="application-card reveal">
+            <div class="application-art art-green">
+              <span>02</span>
+              <div>⌬</div>
+            </div>
+            <div class="application-info">
+              <small>CONTROLE DE QUALIDADE</small>
+              <h3>Indústria farmacêutica</h3>
+              <p>
+                Gestão de análises, resultados
+                e documentação laboratorial.
+              </p>
+            </div>
+          </article>
+
+          <article class="application-card reveal">
+            <div class="application-art art-purple">
+              <span>03</span>
+              <div>◎</div>
+            </div>
+            <div class="application-info">
+              <small>PESQUISA CIENTÍFICA</small>
+              <h3>Universidades</h3>
+              <p>
+                Registro de protocolos, observações
+                e resultados de experimentos.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLUXO DE TRABALHO -->
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="section-label">FLUXO DE TRABALHO</span>
+          <h2>
+            Como os sistemas
+            <span class="gradient-text">se conectam?</span>
+          </h2>
+          <p>
+            Um exemplo de fluxo integrado entre
+            gestão laboratorial e pesquisa.
+          </p>
+        </div>
+
+        <div class="workflow-grid">
+          <div class="workflow-step reveal">
+            <div class="workflow-number">01</div>
+            <h3>Cadastro</h3>
+            <p>Uma amostra é registrada no LIMS.</p>
+          </div>
+          <div class="workflow-step reveal">
+            <div class="workflow-number">02</div>
+            <h3>Experimento</h3>
+            <p>O procedimento é documentado no ELN.</p>
+          </div>
+          <div class="workflow-step reveal">
+            <div class="workflow-number">03</div>
+            <h3>Resultados</h3>
+            <p>Dados e análises são registrados.</p>
+          </div>
+          <div class="workflow-step reveal">
+            <div class="workflow-number">04</div>
+            <h3>Integração</h3>
+            <p>Informações podem ser compartilhadas entre sistemas compatíveis.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DÚVIDAS -->
+    <section class="section" id="faq">
+      <div class="container faq-grid">
+        <div class="section-heading reveal">
+          <span class="section-label">PERGUNTAS FREQUENTES</span>
+          <h2>
+            Ficou com
+            <span class="gradient-text">alguma dúvida?</span>
+          </h2>
+          <p>
+            Respostas para as perguntas
+            mais comuns sobre os sistemas.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              O que significa LIMS? <span>+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Laboratory Information Management System,
+                ou Sistema de Gerenciamento de Informações
+                Laboratoriais. Ajuda a administrar amostras,
+                análises e resultados.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              O que significa ELN? <span>+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Electronic Laboratory Notebook,
+                ou Caderno Eletrônico de Laboratório.
+                Permite documentar experimentos
+                e registros científicos digitalmente.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              LIMS e ELN podem trabalhar juntos? <span>+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Sim. Dependendo das integrações disponíveis,
+                eles podem conectar dados de amostras
+                com registros de experimentos.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Quem utiliza esses sistemas? <span>+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Laboratórios, pesquisadores, analistas,
+                universidades, indústrias e equipes
+                de pesquisa e desenvolvimento.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Preciso saber programar? <span>+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Normalmente não. Muitos sistemas oferecem
+                interfaces visuais, embora configurações
+                avançadas possam exigir suporte técnico.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAMADA FINAL -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-box reveal">
+          <span class="section-label">CONHECIMENTO DIGITAL</span>
+          <h2>
+            Ciência conectada.<br>
+            Conhecimento sem limites.
+          </h2>
+          <p>
+            Aprenda como a tecnologia pode transformar
+            o trabalho dentro dos laboratórios.
+          </p>
+          <a href="#tutorial" class="btn btn-white">
+            Começar a aprender ↗
+          </a>
+          <div class="cta-symbol">✳</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <div>
+
+        <!-- COLOQUE SUA LOGO AQUI TAMBÉM -->
+        <a href="#inicio" class="logo">
+          <img src="./Favicons/Logo Preta.png" alt="GenosData" class="logo-img">
+        </a>
+
+        <p>
+          Ciência, tecnologia e informação em um só lugar.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#inicio">Início</a>
+        <a href="#sistemas">Sistemas</a>
+        <a href="#tutorial">Como usar</a>
+        <a href="#comparacao">Comparação</a>
+        <a href="#faq">Dúvidas</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="currentYear"></span> GenosData</span>
+      <span>Conteúdo educativo sobre LIMS e ELN.</span>≥
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top"
+    aria-label="Voltar ao topo">↑</button>
+
+</body>
+</html>
